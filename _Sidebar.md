@@ -1,1 +1,2 @@
-asdf
+- sidebar1
+- sidebar2
